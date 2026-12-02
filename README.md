@@ -52,7 +52,3 @@ SettingsPage {
     }
 }
 ```
-
-## ライセンス
-
-MIT
