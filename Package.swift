@@ -8,6 +8,7 @@ let package = Package(
         .library(name: "MacSettingsUI", targets: ["MacSettingsUI"])
     ],
     targets: [
-        .target(name: "MacSettingsUI")
+        .target(name: "MacSettingsUI"),
+        .testTarget(name: "MacSettingsUITests", dependencies: ["MacSettingsUI"])
     ]
 )
